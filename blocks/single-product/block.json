@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "catazilo/single-product",
+	"title": "Single Product",
+	"category": "catazilo",
+	"icon": "format-image",
+	"description": "Display one catalog product.",
+	"keywords": ["product", "catalog", "catazilo"],
+	"textdomain": "catazilo",
+	"editorScript": "catazilo-blocks",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 }
+	},
+	"supports": { "html": false, "align": ["wide", "full"] }
+}

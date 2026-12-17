@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "catazilo/featured-products",
+	"title": "Featured Products",
+	"category": "catazilo",
+	"icon": "star-filled",
+	"description": "Display selected catalog products.",
+	"keywords": ["featured", "products", "catazilo"],
+	"textdomain": "catazilo",
+	"editorScript": "catazilo-blocks",
+	"attributes": {
+		"ids": { "type": "array", "default": [] },
+		"columns": { "type": "number", "default": 3 },
+		"showImage": { "type": "boolean", "default": true },
+		"showExcerpt": { "type": "boolean", "default": true },
+		"showCategory": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": ["wide", "full"] }
+}
